@@ -1,4 +1,4 @@
-const CACHE_NAME = 'clock-overlay-v2';
+const CACHE_NAME = 'clock-overlay-v3';
 const ASSETS = [
   './',
   './index.html',
